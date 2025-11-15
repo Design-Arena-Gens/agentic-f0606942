@@ -1,0 +1,94 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 24px 0;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.logoMain {
+  font-size: 24px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: #ffffff;
+}
+
+.logoSub {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #ffffff;
+}
+
+.menu {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+}
+
+.link {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  color: rgba(255, 255, 255, 0.7);
+  transition: color 0.2s ease;
+  text-transform: uppercase;
+}
+
+.link:hover {
+  color: #ffffff;
+}
+
+.cta {
+  padding: 12px 32px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+}
+
+.cta:hover {
+  color: #000000;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .logoMain, .logoSub {
+    font-size: 18px;
+  }
+
+  .cta {
+    padding: 10px 20px;
+    font-size: 11px;
+  }
+}
